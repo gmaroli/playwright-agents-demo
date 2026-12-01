@@ -10,6 +10,10 @@ Approved by: gmaroli (1-Dec-2026)
 | L2  | Incorrect password, does not allow the user to login and shows a clear error message |
 | L3  | Submitting without a username shows error saying that username is required           |
 | L4  | A locked-out user cannot login and is told that their account is locked              |
+| L5  | Submitting with a username but without a password does not allow the user to login and shows an error saying that password is required |
+| L6  | Submitting without a username and password does not allow the user to login and shows an error saying that username is required |
+| L7  | Unknown username does not allow the user to login and shows a clear error message |
+| L8  | A locked-out user with an incorrect password cannot login and is told that their account is locked |
 
 # Test users
 
