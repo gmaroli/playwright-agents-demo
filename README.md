@@ -107,7 +107,7 @@ CLAUDE.md             Rules for the agents
 
 ## CI setup
 
-The workflow in [`.github/workflows/playwright.yml`](.github/workflows/playwright.yml) runs on pushes and pull requests to `main` or `master`. It runs the tests only. It does **not** run any agent.
+The workflow in [`.github/workflows/playwright.yml`](.github/workflows/playwright.yml) runs on pushes and pull requests to `main`. It runs the tests only. It does **not** run any agent.
 
 To use it in your own copy:
 
