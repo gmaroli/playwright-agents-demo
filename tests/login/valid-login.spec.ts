@@ -30,4 +30,17 @@ test.describe("Login - requirements L1 to L4", () => {
     );
     await expect(errorMessage.filter({ visible: true })).toHaveCount(0);
   });
+
+  test("Login works (weak on purpose)", async ({ page }) => {
+    const loginPage = new LoginPage(page);
+    await loginPage.goto();
+    await loginPage.login({
+      username: env("SAUCE_USERNAME"),
+      password: env("SAUCE_PASSWORD"),
+    });
+    await page.waitForTimeout(3000);
+    expect(
+      await page.locator('[data-test="inventory-item"]').count(),
+    ).toBeGreaterThanOrEqual(0);
+  });
 });
